@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, sans-serif" viewBox="0 0 430 285" aria-label="Top view of an example quadrotor with one failed rotor">
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.95" fill="#d1dfe9"/></pattern>
+<g id="rotor"><circle r="55" stroke="#739ed2" fill="#e5f0fb" fill-opacity=".73"/><circle r="49" stroke="#88add7" stroke-dasharray="2 5" fill="none"/><path d="M-48 0Q-45 -12 -15 -6L-3 -4L5 -3L43 -5Q55 3 28 6L4 5L-40 5Z" fill="#2666aa"/><circle r="8" fill="#112f54" stroke="#fff" stroke-width="2"/><circle r="2.4" fill="#bad2ea"/></g></defs>
+<rect x="12" y="0" width="410" height="285" fill="url(#dots)"/>
+<g transform="translate(190,142)">
+<path d="M-138 0H140 M0 -138V138" stroke="#abbfce" stroke-dasharray="5 5"/>
+<path d="M-67 -67L67 67M-67 67L67 -67" stroke="#2a4661" stroke-width="14"/>
+<path d="M-67 -67L67 67M-67 67L67 -67" stroke="#afc3d6" stroke-width="3"/>
+<path d="M-24 -16L-13 -34H13L24 -16V19L13 30H-13L-24 19Z" fill="#14345b" stroke="white" stroke-width="2"/>
+<path d="M-10 -9L0 -23L10 -9L0 -13Z" fill="#fff"/><rect x="-12" y="1" width="24" height="18" rx="3" stroke="#97bce2" fill="#25547e"/>
+<use href="#rotor" transform="translate(-67 -67) rotate(-31)"/><use href="#rotor" transform="translate(-67 67) rotate(29)"/><use href="#rotor" transform="translate(67 67) rotate(-42)"/>
+<g transform="translate(67 -67)"><circle r="55" fill="#fff2ea" stroke="#ce5c35" stroke-dasharray="5 4" stroke-width="1.7"/><path d="M-12 -12L12 12M-12 12L12 -12" stroke="#b84824" stroke-width="5" stroke-linecap="round"/>
+<path d="M16 -16L44 -44H75" fill="none" stroke="#b84824" stroke-width="1.5"/><text x="81" y="-39" font-size="15" fill="#993811" font-weight="650">Rotor loss</text></g>
+</g></svg>
